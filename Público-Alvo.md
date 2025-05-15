@@ -26,14 +26,19 @@ A ideia é que o robô atenda ao desejo de maior eficiência e produtividade no 
 ### Perfil de Usuário
 
 **Idade:** 20-45 anos
+
 **Profissão:** Profissionais de diferentes áreas que trabalham em escritórios ou coworkings.
+
 **Comportamento:** Buscam maximizar sua produtividade, têm familiar idade com tecnologia e preferem soluções práticas para o dia a dia.
+
 **Expectativas:** Esperam eficiência, facilidade de uso e impacto positivo na rotina de trabalho.
 
 ### Persona Primária
 
 **Nome:** Maria Fernanda Costa
+
 **Idade:** 32 anos
+
 **Cargo:** Gerente de Projetos em uma empresa de TI
 
 #### Objetivos
@@ -45,7 +50,9 @@ A ideia é que o robô atenda ao desejo de maior eficiência e produtividade no 
 #### Habilidades
 
 **Especialidade:** Gerenciamento de projetos e equipe.
+
 **Educação:** Graduada em Engenhar ia de Produção, com MBA em Gestão de Projetos.
+
 **Competências específicas:** Gestão de equipe, priorização de tarefas, uso de softwares de gerenciamento de projetos (como Jira, Trello), comunicação eficaz.
 
 #### Tarefas
@@ -57,7 +64,9 @@ A ideia é que o robô atenda ao desejo de maior eficiência e produtividade no 
 #### Relacionamentos
 
 **Equipes internas:** Engenheiros de TI, designers e desenvolvedores.
+
 **Stakeholders externos:** Clientes, fornecedores.
+
 **Gestores:** Diretores de TI e operações.
 
 #### Requisitos
@@ -74,7 +83,9 @@ A ideia é que o robô atenda ao desejo de maior eficiência e produtividade no 
 ### Persona Secundária
 
 **Nome:** João Pedro Martins
+
 **Idade:** 24 anos
+
 **Cargo:** Estagiário de Marketing em um coworking
 
 #### Objetivos
@@ -86,7 +97,9 @@ A ideia é que o robô atenda ao desejo de maior eficiência e produtividade no 
 #### Habilidades
 
 **Especialidade:** Marketing digital e criação de conteúdo.
+
 **Educação:** Cursando Marketing com ênfase em Mídias Digitais.
+
 **Competências específicas:** Gestão de redes sociais, uso de ferramentas de design (como Canva e Adobe Spark), pesquisa de mercado.
 
 #### Tarefas
@@ -98,6 +111,7 @@ A ideia é que o robô atenda ao desejo de maior eficiência e produtividade no 
 #### Relacionamentos
 
 **Colegas de marketing:** Compartilham tarefas de criação e planejamento de campanhas.
+
 **Gestores de outras áreas:** Como vendas e TI, para obter feedback sobre campanhas e resultados.
 
 #### Requisitos
