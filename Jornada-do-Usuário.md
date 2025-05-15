@@ -14,7 +14,7 @@ Com isso, o dia seguiu tranquilo, e o escritório continuou a funcionar sem sobr
 
 Ao longo dessa experiência, tanto Maria quanto João sentiram uma sensação de surpresa e satisfação ao verem que a tecnologia estava, de fato, trabalhando a seu favor. O robô não só realizou a tarefa de for ma eficaz, mas também garantiu que as interações fossem suaves, sem estresse ou interrupções desnecessárias. O escritório agora estava mais organizado, e todos estavam prontos para o próximo desafio, sabendo que Packo estar ia lá para ajudar sempre que necessário.
 
-### Segundo Cenário
+# Segundo Cenário
 
 No escritório TechSpace, um local dinâmico e inovador, onde várias equipes estão imersas em suas tarefas diárias, o robô Packo tem uma missão clara: entregar pacotes para os colaboradores sem interferir no fluxo de trabalho. TechSpace é um ambiente moderno, com grandes mesas compartilhadas, cadeiras ergonômicas e amplos cor redores com plantas e divisórias móveis, que favorecem a movimentação fluida.
 
