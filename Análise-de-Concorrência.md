@@ -1,0 +1,6 @@
+- Pesquise robôs existentes atualmente que possam fazer a tarefa deste projeto.
+- Selecione pelo menos 3 robôs diferentes que podem fazer essa tarefa.
+- Em relação aos concorrentes, respondam as seguintes perguntas?
+  - Existe plataforma similar que atende o mesmo mercado e funcionalidades? Se sim: Quais os pontos positivos? Quais os pontos negativos?
+  - Existe plataforma diferente quanto ao serviço, mas que atenda esse mercado? Se sim: Quais os pontos positivos? Quais os pontos negativos?
+  - Quais plataformas sua equipe acha mais interessantes? Qual a justificativa?
