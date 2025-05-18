@@ -40,3 +40,7 @@ O Packo é projetado para **inspirar confiança e praticidade**, sendo funcional
 
 ## Modelo do Robô
 O robô foi modelado usando URDF, a imagem abaixo ilustra o resultado final
+
+<div align="center">
+<img src="https://github.com/GuhPires/packo/blob/main/Packo%20URDF.png" alt="Modelagem URDF" />
+</div>
