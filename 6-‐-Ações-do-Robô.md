@@ -1,5 +1,3 @@
-## Ações do Robô Packo
-
 | **Ação**                          | **Descrição**                                                                                                                              | **Pré-requisitos**                                                                                  | **Modificações esperadas no ambiente**                                                           |
 |----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
 | **Receber item para entrega**     | O robô abre seu compartimento de carga para que um usuário deposite um item ou pacote a ser entregue.                                     | - Robô em modo “pronto para carga”<br>- Destinatário e local definidos via sistema ou painel       | - Compartimento interno ocupado<br>- Sistema registra nova entrega na fila                      |
