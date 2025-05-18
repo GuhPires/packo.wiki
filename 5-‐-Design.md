@@ -39,4 +39,4 @@ Isso porquê **Ambientes corporativos** preferem designs funcionais e não exage
 O Packo é projetado para **inspirar confiança e praticidade**, sendo funcional, intuitivo e socialmente aceito no contexto de escritórios e coworkings modernos.
 
 ## Modelo do Robô
-- Quais o design mais apropriado para o robô deste projeto? Modele o seu robô com desenhos de formas primitivas (caixas, cilindros, esferas)
+O robô foi modelado usando URDF, a imagem abaixo ilustra o resultado final
